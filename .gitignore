@@ -1,0 +1,36 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# IDE and editor metadata
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build outputs and artifacts
+outputs/
+archives/
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+
+# Generated Power BI exports and temporary artifacts
+*.pbip
+*.pbir
+
+# Notebook checkpoints
+.ipynb_checkpoints/

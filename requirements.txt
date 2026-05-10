@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+faiss-cpu
+python-dotenv
+pandas
+openpyxl
+openai
+numpy
+rich
