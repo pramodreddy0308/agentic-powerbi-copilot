@@ -292,4 +292,4 @@ This project demonstrates:
 
 ## Notes
 
-This project is positioned as an AI Engineering / Analytics Engineering portfolio piece focused on backend automation and data model orchestration, not frontend or full-stack development.
+This project is positioned as an AI Engineering and Analytics Engineering portfolio project focused on autonomous analytics orchestration, semantic modeling, DAX generation, and backend data automation rather than frontend or full-stack application development.
